@@ -50,7 +50,7 @@
         "prepublishOnly": "npm test"
     },
     "devDependencies": {
-        "@plurnk/plurnk-mimetypes": "^3.2.0",
+        "@plurnk/plurnk-mimetypes": "^3.2.1",
         "@types/node": "^26.6.11",
         "typescript": "^7.0.2"
     },
